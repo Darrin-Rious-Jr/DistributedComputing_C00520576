@@ -1,0 +1,93 @@
+Command: ls
+logs.txt
+
+Command: mkdir test1
+
+Command: pwd
+/home/ec2-user/DistributedComputing_C00520576
+
+Command: touch testfile.txt
+
+Command: ps
+    PID TTY          TIME CMD
+   3950 pts/0    00:00:00 bash
+  28474 pts/0    00:00:00 ps
+
+Command: cat > testfile.txt
+Hello, this is a test file. Designed for testing. Yes yes indeed. Testing testing testing. 
+A horse walks into a bar.
+The bartender says, "Why the long face?"
+The horse rampages and causes $30,000 in property damage to the bar.
+Don't mess with horses.
+This was NOT written by a horse.
+This was written by a human person who does NOT eat hay.
+Okay goodbye.
+Jk goodbye
+Jk?
+Nah
+Okay goodbye for real this time.
+...Goodbye
+
+Command: date
+Wed Jan 28 04:15:46 UTC 2026
+
+Command: cal
+    January 2026    
+Su Mo Tu We Th Fr Sa
+             1  2  3
+ 4  5  6  7  8  9 10
+11 12 13 14 15 16 17
+18 19 20 21 22 23 24
+25 26 27 28 29 30 31
+                    
+Command: uptime
+ 04:17:40 up  2:19,  1 user,  load average: 0.00, 0.00, 0.00
+
+Command: tail testfile.txt
+
+Command: rm testfile.txt
+
+Command: rm -r test1
+
+Command: ls
+logs.txt
+
+Command: uname -a
+Linux ip-172-31-24-31.us-east-2.compute.internal 6.1.159-182.297.amzn2023.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Jan 12 11:34:58 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+
+Command: touch fakelogs.txt
+
+Command: cp logs.txt fakelogs.txt
+
+Command: head fakelogs.txt
+---OUTPUT---
+Command: ls
+logs.txt
+Command: mkdir test1
+Command: pwd
+/home/ec2-user/DistributedComputing_C00520576
+Command: touch testfile.txt
+Command: ps
+    PID TTY          TIME CMD
+   3950 pts/0    00:00:00 bash
+  28474 pts/0    00:00:00 ps
+---END OF OUTPUT---
+
+Command: tail fakelogs.txt
+---OUTPUT---
+rm -r test1
+Command: ls
+logs.txt
+Command: ps
+Command: uname -a
+Linux ip-172-31-24-31.us-east-2.compute.internal 6.1.159-182.297.amzn2023.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Jan 12 11:34:58 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Command: touch fakelogs.txt
+Command: head fakelogs.txt
+Command: tail fakelogs.txt
+Command: cp logs.txt fakelogs.txt
+---END OF OUTPUT---
+
+Command: rm fakelogs.txt
+
+Command: ls
+logs.txt
